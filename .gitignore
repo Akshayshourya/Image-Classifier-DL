@@ -10,10 +10,10 @@ __pycache__/
 .ipynb_checkpoints/
 
 # Datasets
-data/
+data/*
 
 # Trained models
-checkpoints/
+checkpoints/*
 *.pt
 *.pth
 *.ckpt
@@ -24,3 +24,7 @@ checkpoints/
 
 # VS Code settings
 .vscode/
+
+# Large numerical data files
+*.npz
+*.npy

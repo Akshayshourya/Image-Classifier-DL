@@ -32,3 +32,47 @@ This project follows an experimental approach involving theoretical exploration,
 ## Project Status
 
 Currently under development. Experiments, research findings, and observations will be documented as the project progresses.
+
+## Dataset
+
+MNIST Handwritten Digit Dataset
+
+- Total samples: 70,000
+- Image dimensions: 28 × 28
+- Features per image: 784
+- Number of classes: 10
+
+## Current Progress
+
+- [x] Dataset acquisition and storage
+- [x] Basic exploratory data analysis
+- [x] Image visualization
+- [x] Class prototype generation
+- [x] Nearest Centroid Classifier implementation
+- [ ] Detailed error analysis
+- [ ] Distance metric comparison
+- [ ] Neural network implementation from scratch
+- [ ] Multilayer Perceptron
+- [ ] Convolutional Neural Network
+- [ ] Comparative model evaluation
+
+## Experimental Results
+
+| Model | Accuracy |
+|---|---:|
+| Nearest Centroid Classifier | 82.1% |
+| Multilayer Perceptron | Pending |
+| Convolutional Neural Network | Pending |
+
+## Project Structure
+
+- `notebooks/` — Exploration and experimental implementations
+- `research/` — Learning notes and research questions
+- `results/` — Experimental results and observations
+- `src/` — Reusable implementations
+- `data/` — Datasets
+- `checkpoints/` — Saved model parameters
+
+## Project Status
+
+Under active development as a learning-oriented experimental project.
