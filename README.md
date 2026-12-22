@@ -29,9 +29,6 @@ To understand how neural networks learn visual representations and classify imag
 
 This project follows an experimental approach involving theoretical exploration, implementation, hypothesis testing, and analysis of results.
 
-## Project Status
-
-Currently under development. Experiments, research findings, and observations will be documented as the project progresses.
 
 ## Dataset
 
@@ -49,8 +46,11 @@ MNIST Handwritten Digit Dataset
 - [x] Image visualization
 - [x] Class prototype generation
 - [x] Nearest Centroid Classifier implementation
-- [ ] Detailed error analysis
-- [ ] Distance metric comparison
+- [x] Visual analysis of misclassified samples
+- [x] Distance metric comparison
+- [x] Confusion matrix and class-wise error analysis
+- [ ] Multiple prototypes per class
+- [ ] Dimensionality reduction experiments
 - [ ] Neural network implementation from scratch
 - [ ] Multilayer Perceptron
 - [ ] Convolutional Neural Network
@@ -58,11 +58,13 @@ MNIST Handwritten Digit Dataset
 
 ## Experimental Results
 
-| Model | Accuracy |
-|---|---:|
-| Nearest Centroid Classifier | 82.1% |
-| Multilayer Perceptron | Pending |
-| Convolutional Neural Network | Pending |
+| Model | Distance/Similarity Metric | Accuracy |
+|---|---|---:|
+| Nearest Centroid | Euclidean Distance | 82.1% |
+| Nearest Centroid | Cosine Similarity | ~82.2% |
+| Nearest Centroid | Manhattan Distance | 67.67% |
+| Multilayer Perceptron | — | Pending |
+| Convolutional Neural Network | — | Pending |
 
 ## Project Structure
 
