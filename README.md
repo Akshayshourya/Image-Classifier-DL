@@ -63,6 +63,7 @@ MNIST Handwritten Digit Dataset
 | Nearest Centroid | Euclidean Distance | 82.1% |
 | Nearest Centroid | Cosine Similarity | ~82.2% |
 | Nearest Centroid | Manhattan Distance | 67.67% |
+| Linear Classifier | LR = 1.0 | 90.93% |
 | Multilayer Perceptron | — | Pending |
 | Convolutional Neural Network | — | Pending |
 

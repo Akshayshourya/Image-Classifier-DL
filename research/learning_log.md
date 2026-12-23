@@ -100,3 +100,78 @@ These hypotheses require further experimental verification.
 - How does image normalization affect each metric?
 - Can multiple centroids represent handwriting variations more effectively?
 - Can dimensionality reduction improve classification?
+
+## Session 03 — Linear Classification and Optimization
+
+**Date:** 22–23 December 2026
+
+### Concepts Explored
+
+- Linear classifiers
+- Weight matrices and bias vectors
+- Linear transformation of input features into class scores
+- Softmax function and probability distributions
+- Classification loss functions
+  - Softmax cross-entropy loss (log loss)
+  - SVM hinge loss
+- Gradient descent
+- Learning rate and its influence on optimization
+- Partial derivatives and the chain rule
+- Gradient computation with respect to weights and biases
+- Interpretation of learned weight representations
+
+### Programming Concepts Learned
+
+- Vectorized implementation of linear classifiers using NumPy
+- Matrix multiplication in forward propagation
+- Handling matrix dimensions during gradient computation
+- Aggregation of gradients across training samples
+- Implementation of an iterative training loop
+- Updating weights and biases using computed gradients
+- Visualization of learned weight vectors as images
+- Plotting and analysing training performance
+
+### Practical Work Completed
+
+- Studied the mathematical foundations of linear classification.
+- Explored the mathematical formulation of log loss and SVM loss.
+- Derived gradients required for parameter optimization.
+- Implemented a linear classifier from scratch.
+- Conducted experiments using different learning rates.
+- Visualized learned weight vectors as 28 × 28 images.
+- Analysed training behaviour through graphical representations.
+- Compared classification performance across learning rates.
+
+### Experimental Results
+
+| Learning Rate | Recorded Accuracy |
+|---:|---:|
+| 0.001 | 44.48% |
+| 0.01 | 78.93% |
+| 0.1 | 87.11% |
+| 0.5 | 90.17% |
+| 1.0 | 90.93% |
+| 5.0 | 86.04% |
+
+### Important Observations
+
+- Classification accuracy does not increase indefinitely with the learning rate.
+- Very small learning rates produced considerably lower accuracy within the experimental training duration.
+- Accuracy progressively improved as the learning rate increased from 0.001 to 1.0.
+- A learning rate of 1.0 produced the highest recorded accuracy among the tested configurations.
+- Increasing the learning rate further to 5.0 resulted in a decline in accuracy.
+- Learned weight representations were visualized to investigate the effect of learning rate on the parameters learned by the classifier.
+
+### Hypotheses
+
+- Smaller learning rates may require more training iterations to converge.
+- Excessively large learning rates may cause parameter updates to overshoot regions of lower loss.
+- Different learning rates may influence both the convergence behaviour and the learned weight representations.
+
+### Questions for Future Exploration
+
+- Can smaller learning rates achieve comparable accuracy when trained for more iterations?
+- Does a learning rate of 5.0 cause oscillations in the loss function?
+- Would learning rates between 0.5 and 5.0 produce better results?
+- How does learning rate affect the visual structure of learned weights?
+- Can adaptive learning rates improve convergence?
