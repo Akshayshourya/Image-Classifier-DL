@@ -49,23 +49,35 @@ MNIST Handwritten Digit Dataset
 - [x] Visual analysis of misclassified samples
 - [x] Distance metric comparison
 - [x] Confusion matrix and class-wise error analysis
+- [x] Multilayer perceptron implementation from scratch
+- [x] Mathematical derivation of backpropagation
+- [x] Nonlinear activation functions
+- [x] Xavier initialization
+- [x] Theoretical exploration of He initialization
+- [x] Learning rate analysis for MLP
+- [x] Hidden-layer weight visualization
+- [x] Loss and accuracy curve analysis
+- [ ] Xavier vs He initialization comparison
+- [ ] Activation and gradient variance analysis
+- [ ] Network width and depth experimentation
+- [ ] Convolutional neural network implementation
 - [ ] Multiple prototypes per class
 - [ ] Dimensionality reduction experiments
 - [ ] Neural network implementation from scratch
-- [ ] Multilayer Perceptron
 - [ ] Convolutional Neural Network
 - [ ] Comparative model evaluation
 
+
 ## Experimental Results
 
-| Model | Distance/Similarity Metric | Accuracy |
-|---|---|---:|
-| Nearest Centroid | Euclidean Distance | 82.1% |
-| Nearest Centroid | Cosine Similarity | ~82.2% |
-| Nearest Centroid | Manhattan Distance | 67.67% |
-| Linear Classifier | LR = 1.0 | 90.93% |
-| Multilayer Perceptron | — | Pending |
-| Convolutional Neural Network | — | Pending |
+| Model                        | Distance/Similarity Metric         | Accuracy |
+| ---------------------------- | ---------------------------------- | -------: |
+| Nearest Centroid             | Euclidean Distance                 |    82.1% |
+| Nearest Centroid             | Cosine Similarity                  |   ~82.2% |
+| Nearest Centroid             | Manhattan Distance                 |   67.67% |
+| Linear Classifier            | LR = 1.0                           |   90.93% |
+| Multilayer Perceptron        | 128 Hidden Units, Xavier, LR = 1.0 |   93.69% |
+| Convolutional Neural Network | Pending                            |        — |
 
 ## Project Structure
 

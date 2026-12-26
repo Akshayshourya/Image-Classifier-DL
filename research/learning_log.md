@@ -145,13 +145,13 @@ These hypotheses require further experimental verification.
 ### Experimental Results
 
 | Learning Rate | Recorded Accuracy |
-|---:|---:|
-| 0.001 | 44.48% |
-| 0.01 | 78.93% |
-| 0.1 | 87.11% |
-| 0.5 | 90.17% |
-| 1.0 | 90.93% |
-| 5.0 | 86.04% |
+| ------------: | ----------------: |
+|         0.001 |            44.48% |
+|          0.01 |            78.93% |
+|           0.1 |            87.11% |
+|           0.5 |            90.17% |
+|           1.0 |            90.93% |
+|           5.0 |            86.04% |
 
 ### Important Observations
 
@@ -175,3 +175,97 @@ These hypotheses require further experimental verification.
 - Would learning rates between 0.5 and 5.0 produce better results?
 - How does learning rate affect the visual structure of learned weights?
 - Can adaptive learning rates improve convergence?
+
+## Session 04 — Multilayer Perceptron and Weight Initialization
+
+**Date:** 24–26 December 2026
+
+### Concepts Explored
+
+- Multilayer perceptron (MLP)
+- Hidden layers and hidden representations
+- Nonlinear activation functions
+- Rectified Linear Unit (ReLU)
+- Forward propagation through multiple layers
+- Backpropagation through multiple computational paths
+- Application of the chain rule in neural networks
+- Gradient computation for hidden and output layers
+- Vectorized representation of gradient equations
+- Weight initialization strategies
+- Xavier (Glorot) initialization
+- He (Kaiming) initialization
+- Variance propagation during forward and backward passes
+- Influence of network depth on optimization
+
+### Programming Concepts Learned
+
+- Implementation of multilayer neural networks using NumPy
+- Management of weight matrices across multiple layers
+- Vectorized forward and backward propagation
+- Element-wise multiplication of gradients
+- Initialization of weight matrices using fan-in and fan-out
+- Visualization of hidden-layer weight vectors
+- Tracking loss and accuracy across training epochs
+
+### Practical Work Completed
+
+- Studied and derived the mathematical foundations of a multilayer perceptron.
+- Derived gradients for hidden-layer and output-layer parameters.
+- Implemented a multilayer perceptron from scratch.
+- Implemented Xavier weight initialization.
+- Studied the mathematical intuition behind Xavier and He initialization.
+- Evaluated the MLP across six different learning rates.
+- Visualized learned weight representations.
+- Generated accuracy-versus-epoch plots.
+- Generated loss-versus-epoch plots.
+- Compared classification performance with the previously implemented linear classifier.
+
+### Network Architecture
+
+- Input layer: 784 features
+- Hidden layer: 128 neurons
+- Hidden activation: ReLU
+- Output layer: 10 neurons
+- Weight initialization: Xavier
+- Total trainable parameters: 101,770
+
+### Experimental Results
+
+| Learning Rate | Recorded Accuracy |
+| ------------: | ----------------: |
+|         0.001 |            18.81% |
+|          0.01 |            68.82% |
+|           0.1 |            88.83% |
+|           0.5 |            92.56% |
+|           1.0 |            93.69% |
+|           5.0 |            11.35% |
+
+### Important Observations
+
+- Hidden layers combined with nonlinear activation functions allow neural networks to represent nonlinear decision boundaries.
+- Gradients of hidden-layer parameters depend on multiple downstream computational paths.
+- Weight initialization influences the propagation of activation and gradient variance.
+- A learning rate of 1.0 produced the highest recorded accuracy among the tested configurations.
+- The MLP exhibited a considerably larger decline in accuracy at a learning rate of 5.0 than the linear classifier.
+- Increasing model complexity does not guarantee improved performance under every optimization configuration.
+- The highest recorded MLP accuracy exceeded that of the linear classifier by 2.76 percentage points.
+
+### Hypotheses
+
+- The additional trainable layer may make optimization more sensitive to large learning rates.
+- Smaller learning rates may require additional training epochs to achieve comparable performance.
+- He initialization may provide better variance preservation when using ReLU activation functions.
+- Hidden-layer representations may capture useful combinations of pixel-level features that cannot be represented by a single linear transformation.
+
+These hypotheses require further experimental verification.
+
+### Questions for Future Exploration
+
+- How does He initialization compare with Xavier initialization under identical training conditions?
+- How does activation variance change across layers during forward propagation?
+- How does gradient variance change during backpropagation?
+- Why does the MLP perform poorly at a learning rate of 5.0?
+- How does the number of hidden neurons affect classification performance?
+- What features are represented by individual hidden neurons?
+- How does adding additional hidden layers affect optimization and generalization?
+- How can convolutional layers exploit spatial relationships between pixels?
